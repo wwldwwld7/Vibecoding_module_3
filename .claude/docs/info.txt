@@ -1,0 +1,28 @@
+/model : 사용하는 기본 모델 설정
+1일차에는 sonnet 을 사용
+2일차에는 필요한 모델을 지정하여 사용
+/config : 커스텀 세팅
+/context : 현재 대화의 context window 확인
+/usage : 현재 세션 사용량 확인
+/help : 기본 사용법 단축키
+
+/resume : 다시 이어서
+/compact : 압축
+/clear
+
+/permissions
+
+
+ 해당 프로젝트 내용을 git에 올려서 초기화 하고 싶어.                                                 
+  # 과제                                                                                              
+  - Step 1. git에 `VibeCoding_game1` 이름의 레포지토리를 만들고, 초기화 해줘.
+  - Step 2. 해당 프로젝트의 내용을 레포지토리에 push 해줘                                             
+    - git status -> git add -> git commit -> git push  
+
+
+CLAUDE.md
+클로드가 확인하는 메인 지침
+
+
+/agents
+
